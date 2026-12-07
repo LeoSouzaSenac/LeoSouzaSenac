@@ -50,7 +50,7 @@ Sou estudante do Técnico em Desenvolvimento de Sistemas no Senac São Leopoldo.
 ![Estatísticas](https://github-readme-stats.vercel.app/api?username=LeoSouzaSenac&show_icons=true&theme=tokyonight)
 ![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=LeoSouzaSenac&layout=compact&theme=tokyonight)
 
-![Streak](https://streak-stats.demolab.com?user=SEU-USUARIO&theme=tokyonight)
+![Streak](https://streak-stats.demolab.com?user=LeoSouzaSenac&theme=tokyonight)
 
 </div>
 
