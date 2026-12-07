@@ -1,0 +1,76 @@
+name: Atualizar perfil GitHub
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Criar pasta de imagens
+        run: mkdir -p assets
+
+      - name: Gerar estatísticas
+        id: stats
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight
+          path: assets/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Gerar linguagens
+        id: langs
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight
+          path: assets/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Gerar cobrinha
+        id: snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            assets/github-snake.svg
+            assets/github-snake-dark.svg?palette=github-dark
+
+      - name: Publicar imagens válidas
+        env:
+          STATS: ${{ steps.stats.outcome }}
+          LANGS: ${{ steps.langs.outcome }}
+          SNAKE: ${{ steps.snake.outcome }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ "$STATS" = success ]; then git add assets/stats.svg; fi
+          if [ "$LANGS" = success ]; then git add assets/top-langs.svg; fi
+          if [ "$SNAKE" = success ]; then git add assets/github-snake.svg assets/github-snake-dark.svg; fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'Atualizar imagens do perfil'
+            git push
+          fi
+          if [ "$STATS" != success ] || [ "$LANGS" != success ] || [ "$SNAKE" != success ]; then
+            echo 'Uma ou mais imagens não foram atualizadas. Consulte os logs.'
+            exit 1
+          fi
