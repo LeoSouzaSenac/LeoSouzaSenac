@@ -1,7 +1,7 @@
-<!-- Substitua todos os campos em MAIÚSCULAS. Remova seções que não correspondem ao seu perfil. -->
+<!-- Modelo de perfil para estudantes. Personalize a apresentação e os contatos. -->
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:14213d,100:3178c6&height=190&section=header&text=SEU%20NOME&fontSize=42&fontColor=ffffff)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:14213d,100:3178c6&height=190&section=header&text=Leonardo&fontSize=42&fontColor=ffffff)
 
 # Olá, eu sou Leonardo!
 
@@ -9,8 +9,10 @@
 
 [![Texto animado](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=3178C6&center=true&vCenter=true&width=500&lines=Software+Development+Student;JavaScript+%7C+TypeScript;MySQL+%7C+Git)](https://git.io/typing-svg)
 
+<!-- Descomente e personalize quando tiver os endereços reais:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/SEU-LINKEDIN/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL)
+-->
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LeoSouzaSenac)
 
 </div>
@@ -19,9 +21,9 @@
 
 Sou estudante do Técnico em Desenvolvimento de Sistemas no Senac São Leopoldo. Estou desenvolvendo projetos com JavaScript, TypeScript, programação orientada a objetos e MySQL. Busco minha primeira oportunidade na área de tecnologia.
 
-- Interesse: desenvolvimento de software
-- Formação: Técnico em Desenvolvimento de Sistemas (em andamento)
-- Conhecimentos: algoritmos, POO, SQL, versionamento e inglês técnico
+- Interesse: desenvolvimento de software.
+- Formação: Técnico em Desenvolvimento de Sistemas (em andamento).
+- Conhecimentos: algoritmos, POO, SQL, versionamento e inglês técnico.
 
 ## Tecnologias e ferramentas
 
@@ -36,44 +38,49 @@ Sou estudante do Técnico em Desenvolvimento de Sistemas no Senac São Leopoldo.
 
 ## Projetos em destaque
 
+[Confira meus repositórios públicos](https://github.com/LeoSouzaSenac?tab=repositories).
+
+<!-- Substitua os exemplos pelos projetos reais e remova este comentário para exibir a tabela:
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
-| [Sistema RPG](https://github.com/SEU-USUARIO/REPOSITORIO-RPG) | Sistema de combate com classes e interfaces | TypeScript |
-| [Banco de estoque](https://github.com/SEU-USUARIO/REPOSITORIO-BANCO) | Modelagem relacional e consultas | MySQL |
-| [Algoritmos](https://github.com/SEU-USUARIO/REPOSITORIO-ALGORITMOS) | Resolução de problemas | JavaScript |
+| [Sistema RPG](https://github.com/LeoSouzaSenac/REPOSITORIO-RPG) | Sistema de combate com classes e interfaces | TypeScript |
+| [Banco de estoque](https://github.com/LeoSouzaSenac/REPOSITORIO-BANCO) | Modelagem relacional e consultas | MySQL |
+| [Algoritmos](https://github.com/LeoSouzaSenac/REPOSITORIO-ALGORITMOS) | Resolução de problemas | JavaScript |
+-->
 
 ## Estatísticas e linguagens
 
-<!-- Serviços externos podem falhar; remova os cards indisponíveis ou hospede sua própria instância. -->
+<!-- Os dois primeiros SVGs são gerados pelo workflow profile.yml. -->
 <div align="center">
 
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=LeoSouzaSenac&show_icons=true&theme=tokyonight)
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=LeoSouzaSenac&layout=compact&theme=tokyonight)
+<img height="165" alt="Estatísticas do GitHub" src="./assets/stats.svg" />
+<img height="165" alt="Linguagens mais usadas" src="./assets/top-langs.svg" />
 
-![Streak](https://streak-stats.demolab.com?user=LeoSouzaSenac&theme=tokyonight)
+![Streak](https://streak-stats.demolab.com/?user=LeoSouzaSenac&theme=tokyonight&type=svg)
 
 </div>
 
 ## Gráfico de atividade
 
-![Atividade](https://github-readme-activity-graph.vercel.app/graph?username=LeoSouzaSenac&theme=tokyo-night)
+![Atividade](https://gitbanners.com/LeoSouzaSenac/activity.svg?theme=tokyo-night)
 
 ## Troféus
 
-![Troféus](https://github-profile-trophy.vercel.app/?username=LeoSouzaSenac&theme=darkhub&row=1&column=5&margin-w=8)
+<!-- Instância alternativa listada pelo projeto oficial; sujeita a indisponibilidade. -->
+![Troféus](https://github-profile-trophy-fork-two.vercel.app/?username=LeoSouzaSenac&theme=darkhub&row=1&column=5&margin-w=8)
 
 ## Animação de contribuições
 
-<!-- Só aparecerá após executar o workflow snake.yml e criar a branch output. -->
+<!-- Os arquivos são criados pelo workflow profile.yml. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeoSouzaSenac/SEU-USUARIO/output/github-snake-dark.svg" />
-  <img alt="Animação de contribuições" src="https://raw.githubusercontent.com/SEU-USUARIO/LeoSouzaSenac/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+  <img alt="Animação de contribuições" src="./assets/github-snake.svg" />
 </picture>
 
 ## Contato
 
-- LinkedIn: https://www.linkedin.com/in/SEU-LINKEDIN/
-- E-mail: SEU-EMAIL
+- GitHub: [LeoSouzaSenac](https://github.com/LeoSouzaSenac)
+<!-- Adicione seu LinkedIn e e-mail reais. -->
 
 <div align="center">
 
